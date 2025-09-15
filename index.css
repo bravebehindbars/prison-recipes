@@ -1,0 +1,20 @@
+
+.carousel-inner .carousel-item img {
+        height: 400px; /* Set a desired fixed height */
+        width: 300%; /* Maintain responsiveness for width */
+        object-fit: cover; /* Crop and center image within the fixed height */
+}
+
+.navbar-brand{
+  font-size:50px;
+}
+
+body {
+  background-image: url("./img/yellow.jpg");
+  background-repeat: repeat;
+ 
+}
+
+.navbar {
+  background-color: peachpuff;
+}

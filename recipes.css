@@ -1,0 +1,16 @@
+.card {
+	width:400px;
+}
+
+.col-md-4 {
+	width:20%;
+}
+
+body {
+  background-image: url("./img/yellow.jpg");
+  background-repeat: repeat;
+}
+
+.navbar {
+  background-color: peachpuff;
+}

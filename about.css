@@ -1,0 +1,14 @@
+body {
+  background-image: url("./img/yellow.jpg");
+  background-repeat: repeat; 
+}
+
+.text {
+	background-color: peachpuff;
+	font-size: 7vh;
+	margin-top: 100px;
+}
+
+.navbar {
+  background-color: peachpuff;
+}
